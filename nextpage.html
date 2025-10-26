@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Pawpals - Adopt a Pet</title>
+</head>
+
+<body>
+  <header>
+    <header class="navbar">
+      <div class="logo-section">
+        <img src="pawpals.jpg"
+        alt="Pawpals Logo" class="logo">
+        <h2>Pawpals</h2>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Blogs</a>
+        <a href="#">About us</a>
+      </nav>
+    </header>
+  </header>
+  <hr>
+  <div class="content">
+  <h2>Adpot a shelter animals</h2>
+<p>In a world that changes faster every day, adaptation isnt just a skill its a necessity. Whether in technology, business, education, or personal growth, the ability to adjust and evolve determines success.
+Adaptation means being open to new ideas, learning from mistakes, and embracing change with courage. Its about seeing challenges not as obstacles, but as opportunities to grow stronger and smarter.
+
+On this website, we believe that those who adapt thrive. By learning, improving, and staying flexible, we can build a future where progress never stops and where every change becomes a new chance to succeed.
+Our adoptable animals are all spayed/neutered (kapon) and vaccinated.Because they lived a difficult life before being rescued, we need to be sure that they get adopted by loving humans and wont be subjected to further cruelty or neglect
+</p>
+</div>
+  <h3>Meet your new Best Buddy!</h3>
+  <img src="Moon.png" alt="dog" width="300"><br>
+  <p>Name: Moon</p>
+  <p>Breed: Schweenie</p>
+  <p>Age: 1year</p>
+  <p>Personality: Playful,Friendly, And Loves to hugs</p>
+
+  <button onclick="adoptPet()">Adopt Me!🐱</button>
+
+  <p id="message"></p>
+  <!--css link-->
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    function adoptPet() {
+      document.getElementById("message").innerText = " Thank you for adopting! Your new furry friend is waiting for you!"
+    }
+  </script>
+</body>
+
+</html>
